@@ -1,0 +1,1 @@
+![High-level Architecture](https://docs.google.com/file/d/0B75fn5jlTYO3SFJvOTN2STNseWM/edit?usp=sharing)
